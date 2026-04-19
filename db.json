@@ -1,0 +1,217 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Mouse",
+      "price": 25.99,
+      "category": "Electronics",
+      "stock": 50,
+      "rating": 4.5,
+      "description": "Ergonomic wireless mouse with USB receiver",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 2,
+      "name": "Mechanical Keyboard",
+      "price": 89.99,
+      "category": "Electronics",
+      "stock": 30,
+      "rating": 4.8,
+      "description": "Backlit mechanical keyboard with tactile switches",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 3,
+      "name": "Noise Cancelling Headphones",
+      "price": 199.0,
+      "category": "Electronics",
+      "stock": 15,
+      "rating": 4.7,
+      "description": "Over-ear headphones with active noise cancellation",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 4,
+      "name": "Smart Watch",
+      "price": 149.5,
+      "category": "Wearables",
+      "stock": 25,
+      "rating": 4.3,
+      "description": "Fitness tracker and smartwatch with heart rate monitor",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 5,
+      "name": "Laptop Stand",
+      "price": 35.0,
+      "category": "Accessories",
+      "stock": 100,
+      "rating": 4.6,
+      "description": "Adjustable aluminum stand for laptops up to 17 inches",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 6,
+      "name": "USB-C Hub",
+      "price": 45.99,
+      "category": "Accessories",
+      "stock": 60,
+      "rating": 4.4,
+      "description": "7-in-1 USB-C adapter with HDMI and SD card reader",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 7,
+      "name": "Portable SSD 1TB",
+      "price": 110.0,
+      "category": "Storage",
+      "stock": 20,
+      "rating": 4.9,
+      "description": "High-speed external solid state drive",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 8,
+      "name": "Webcam 1080p",
+      "price": 59.0,
+      "category": "Electronics",
+      "stock": 40,
+      "rating": 4.2,
+      "description": "Full HD webcam for video calls and streaming",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 9,
+      "name": "Desk Lamp",
+      "price": 29.99,
+      "category": "Home Office",
+      "stock": 75,
+      "rating": 4.5,
+      "description": "LED desk lamp with adjustable brightness and USB port",
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 10,
+      "name": "Gaming Mouse Pad",
+      "price": 15.5,
+      "category": "Accessories",
+      "stock": 120,
+      "rating": 4.8,
+      "description": "Large cloth surface mouse pad with non-slip base",
+      "image": "https://via.placeholder.com/150"
+    }
+  ],
+
+  "books": [
+    {
+      "id": 1,
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "price": 10.99,
+      "genre": "Classic",
+      "stock": 45,
+      "rating": 4.7,
+      "description": "A story of wealth, love, and the American Dream in the 1920s.",
+      "image": "https://placeholder.com"
+    },
+    {
+      "id": 2,
+      "title": "1984",
+      "author": "George Orwell",
+      "price": 12.5,
+      "genre": "Dystopian",
+      "stock": 30,
+      "rating": 4.9,
+      "description": "A chilling look at a futuristic society under constant surveillance.",
+      "image": "https://placeholder.com"
+    },
+    {
+      "id": 3,
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "price": 15.0,
+      "genre": "Fantasy",
+      "stock": 25,
+      "rating": 4.8,
+      "description": "Bilbo Baggins embarks on an epic quest to reclaim a stolen treasure.",
+      "image": "https://placeholder.com"
+    },
+    {
+      "id": 4,
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "price": 9.99,
+      "genre": "Fiction",
+      "stock": 50,
+      "rating": 4.9,
+      "description": "A moving tale of racial injustice and loss of innocence in the American South.",
+      "image": "https://placeholder.com"
+    },
+    {
+      "id": 5,
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "price": 18.0,
+      "genre": "Self-Help",
+      "stock": 100,
+      "rating": 4.8,
+      "description": "A guide to building good habits and breaking bad ones with small changes.",
+      "image": "https://placeholder.com"
+    },
+    {
+      "id": 6,
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "price": 14.25,
+      "genre": "Adventure",
+      "stock": 60,
+      "rating": 4.6,
+      "description": "A shepherd boy travels to find treasure and discovers his personal legend.",
+      "image": "https://placeholder.com"
+    },
+    {
+      "id": 7,
+      "title": "Sapiens",
+      "author": "Yuval Noah Harari",
+      "price": 22.0,
+      "genre": "History",
+      "stock": 15,
+      "rating": 4.7,
+      "description": "A brief history of humankind from the Stone Age to the present.",
+      "image": "https://placeholder.com"
+    },
+    {
+      "id": 8,
+      "title": "Educated",
+      "author": "Tara Westover",
+      "price": 16.99,
+      "genre": "Memoir",
+      "stock": 20,
+      "rating": 4.5,
+      "description": "A woman leaves her survivalist family to pursue an academic life.",
+      "image": "https://placeholder.com"
+    },
+    {
+      "id": 9,
+      "title": "The Silent Patient",
+      "author": "Alex Michaelides",
+      "price": 13.5,
+      "genre": "Thriller",
+      "stock": 40,
+      "rating": 4.4,
+      "description": "A psychological thriller about a woman who stops speaking after a crime.",
+      "image": "https://placeholder.com"
+    },
+    {
+      "id": 10,
+      "title": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman",
+      "price": 20.0,
+      "genre": "Psychology",
+      "stock": 10,
+      "rating": 4.6,
+      "description": "An exploration of the two systems that drive the way we think.",
+      "image": "https://placeholder.com"
+    }
+  ]
+}
